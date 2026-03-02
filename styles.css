@@ -1,0 +1,301 @@
+body {
+font-family: "Bai Jamjuree", sans-serif;
+font-weight: 400;
+background-image: url("images/bg-header-mobile.png");
+background-repeat: no-repeat;
+background-size: cover;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+}
+header h1 {
+    font-size: 3rem;
+    color: hsl(210, 10%, 33%);
+}
+
+header p {
+    font-size: 1.3rem;
+    color: hsl(201, 11%, 66%);
+}
+
+.btns{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.btn_ios{
+    background-color: hsl(171, 66%, 44%);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    box-shadow: 0rem 0.2rem .5rem 0px hsl(171, 66%, 44%);
+}
+.btn_mac{
+    background-color: hsl(233, 100%, 69%);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    box-shadow: 0rem 0.2rem .5rem 0px hsl(233, 100%, 69%);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+h2 {
+    font-size: 2.5rem;
+    color: hsl(210, 10%, 33%);
+    padding: 2rem 2rem 1rem 2rem;
+}
+main p {
+    font-size: 1.3rem;
+    color: hsl(201, 11%, 66%);
+    padding: 0rem 2rem 2rem 2rem;
+}
+
+main img {
+    width: 90%;
+    max-width: 500px;
+}
+
+h3 {
+    font-size: 2.2rem;
+    color: hsl(210, 10%, 33%);
+}
+.devices {
+    margin-top: 4rem;
+}
+
+.devices img {
+    margin: 2rem 0;
+}
+.br {
+    padding: 0 2rem;
+}
+.icons {
+    width: 20%;
+    max-width: 100px;
+    margin: 2rem 0;
+}
+.brands {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    margin: 4rem 0;
+}
+
+footer{
+    background-color: hsl(201, 11%, 66%);
+    background-size: cover;
+    color: hsl(210, 10%, 33%);
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+footer img {
+    width: 20%;
+    max-width: 100px;
+    margin-bottom: 2rem;
+}
+footer a{
+    color: hsl(210, 10%, 33%);
+    text-decoration: none;
+    margin: .8rem 0;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.logos{
+    margin: 3rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+/* improve touch targets and keyboard accessibility for social links */
+.logos a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px; /* increases hit area without changing visual layout */
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.logos a:focus{
+    outline: 3px solid rgba(23,200,150,0.18);
+    outline-offset: 4px;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    body {
+        background-image: url("images/bg-header-desktop.png");
+    }
+    header p{
+        width: 50%;
+    }
+    .btns{
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+        justify-content: center;
+    }
+    main p{
+        width: 50%;
+    }
+    h3{
+        margin: 0;
+    }
+    .computer {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-start;
+        margin: 2rem 0;
+        gap: 2rem;
+    }
+    .computer img {
+        width: 60%;
+        max-width: 100%;
+       margin: 0;
+       position: relative;
+       left: -2%;
+    }
+    .features {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        text-align: left;
+    }
+    .features p{
+        width: 80%;
+        padding: 0;
+        margin: 0 0 2.5rem 0;
+    }
+    .features h3{
+        padding: 0;
+        margin: 2rem 0 0 0;
+    }
+
+    .devices{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 7rem;
+    }
+    .devices img {
+        width: 60%;
+        max-width: 100%;
+        margin: 4rem 0;
+    }
+    .list {
+        display: flex;
+        flex-direction: row;
+        justify-content: center; 
+        align-items: baseline;
+        width: 80%;    
+        gap: 2rem;  
+        margin: 4rem 0; 
+    }
+    .list-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: 30%;
+    }
+    .list-item img{
+        width: 10%;
+        padding: 0;
+        margin: 0;
+    }
+    .list-item h4{
+        padding: 0;
+        margin: 1rem 0;
+        font-size: 1.5rem;
+        color: hsl(210, 10%, 33%);
+    }
+    .list-item p{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+    }
+
+    .brands {
+        flex-direction: row;
+        gap: 7rem;
+        margin: 7rem 0;
+    }
+    .bottom {
+        margin: 5rem 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    footer{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    .links {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        column-gap: 3rem;
+        row-gap: 1rem;
+    }
+    .btn_ios:hover{
+        opacity: 0.8;
+    }
+    .btn_mac:hover{
+        opacity: 0.8;
+    }
+    a:hover{
+        color: hsl(171, 66%, 44%);
+    }
+    .logos img{
+        width: 100%;
+
+    }
+    
+    .logos a{
+        color: hsl(210, 10%, 33%);
+        transition: color 180ms ease-in-out, background-color 120ms ease-in-out;
+        padding: 8px;
+        border-radius: 6px;
+    }
+    .logos a:hover{
+        color: hsl(171, 66%, 44%);
+        background-color: rgba(0,0,0,0.02);
+    }
+    .logos a:focus{
+        outline: 3px solid rgba(23,200,150,0.18);
+        outline-offset: 4px;
+    }
+}
